@@ -1,0 +1,6 @@
+@LmsBackend_HostAddress = http://localhost:5073
+
+GET {{LmsBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
